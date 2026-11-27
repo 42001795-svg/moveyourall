@@ -1,0 +1,36 @@
+MOVEYOURALL — GUIDE D'UTILISATION
+=================================
+
+CONTENU DU DOSSIER
+- index.html : page d'accueil
+- apropos.html : présentation du concept
+- services.html : détail des prestations
+- tarifs.html : formules et prix indicatifs
+- formulaire.html : accès au Google Forms existant
+- informations.html : dossier marketing en huit parties
+- style.css : styles communs aux six pages
+- script.js : navigation mobile et page active
+- images/ : illustrations SVG locales
+- prompts.md : prompts structurants et analyse critique de l'IA
+
+OUVRIR LE SITE
+1. Décompressez MOVEYOURALL.zip.
+2. Ouvrez le dossier MOVEYOURALL.
+3. Double-cliquez sur index.html : le site s'ouvre dans votre navigateur.
+4. Vous pouvez aussi ouvrir le dossier dans Sublime Text pour consulter ou modifier les fichiers.
+
+MODIFIER LE SITE
+- Les textes sont dans les fichiers .html.
+- Les couleurs, polices, espacements et mises en page sont dans style.css.
+- Le menu mobile et la mise en évidence de la page courante sont dans script.js.
+- Les visuels locaux sont dans le dossier images/ (format SVG, modifiable avec un éditeur de texte ou un logiciel vectoriel).
+
+QUESTIONNAIRE
+Le bouton de la page « Questionnaire » ouvre le Google Forms fourni dans le cahier des charges. La connexion à Google Forms nécessite Internet.
+
+À SAVOIR
+MOVEYOURALL est un concept fictif universitaire. Les tarifs, objectifs, personas et projections commerciales sont des hypothèses pédagogiques. Le service de garde d'enfants est une piste à étudier, pas une prestation existante. Les illustrations SVG sont des visuels vectoriels de remplacement et non des photographies.
+
+Le site charge les polices DM Sans et Manrope depuis Google Fonts lorsqu'une connexion Internet est disponible. En l'absence de connexion, des polices de secours sont utilisées.
+
+Pensez à vérifier le formulaire Google Forms et ses paramètres de confidentialité avant toute diffusion.
